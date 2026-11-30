@@ -312,6 +312,7 @@ The SDK examples in this repository use `https://api.relayrouter.app/v1` by defa
 - [FAQ](./docs/faq.md)
 - [Troubleshooting](./docs/troubleshooting.md)
 - [Security policy](./SECURITY.md)
+- [Join the RelayRouter Discord community](https://discord.gg/MEdCarjE)
 
 ## Security
 

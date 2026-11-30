@@ -312,6 +312,7 @@ RelayRouter API 키를 입력합니다. OpenAI 호환에는 `https://api.relayro
 - [자주 묻는 질문](./docs/faq.md)
 - [문제 해결](./docs/troubleshooting.md)
 - [보안 정책](./SECURITY.md)
+- [RelayRouter Discord 커뮤니티 참여](https://discord.gg/MEdCarjE)
 
 API 키를 Git에 커밋하지 마세요. `.env` 또는 배포 플랫폼의 비밀 관리자에 보관하세요.
 

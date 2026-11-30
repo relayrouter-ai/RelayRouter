@@ -312,6 +312,7 @@ Die SDK-Beispiele in diesem Repository verwenden standardmäßig `https://api.re
 - [Häufige Fragen](./docs/faq.md)
 - [Fehlerbehebung](./docs/troubleshooting.md)
 - [Sicherheitsrichtlinie](./SECURITY.md)
+- [Der RelayRouter-Community auf Discord beitreten](https://discord.gg/MEdCarjE)
 
 Übertrage deinen API-Schlüssel niemals an Git. Bewahre ihn in `.env` oder im Secret Manager deiner Plattform auf.
 

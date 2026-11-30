@@ -312,6 +312,7 @@ RelayRouter предоставляет единый API, совместимый 
 - [Частые вопросы](./docs/faq.md)
 - [Устранение неполадок](./docs/troubleshooting.md)
 - [Политика безопасности](./SECURITY.md)
+- [Присоединиться к сообществу RelayRouter в Discord](https://discord.gg/MEdCarjE)
 
 Никогда не добавляйте API-ключ в Git. Храните его в `.env` или в менеджере секретов платформы.
 

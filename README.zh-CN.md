@@ -312,6 +312,7 @@ RelayRouter 用一套兼容 OpenAI 的 API 连接多个模型服务商，让你�
 - [常见问题](./docs/faq.md)
 - [故障排查](./docs/troubleshooting.md)
 - [安全政策](./SECURITY.md)
+- [加入 RelayRouter Discord 社区](https://discord.gg/MEdCarjE)
 
 ## 安全提示
 

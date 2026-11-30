@@ -7,6 +7,7 @@
 - Added localized guides in English, Simplified Chinese, Russian, Korean, Japanese, Spanish, German, and Indonesian.
 - Documented RelayRouter setup for CC Switch, Cherry Studio, and DeepSeek Harness.
 - Added FAQ, troubleshooting, security guidance, automated announcements, and the MIT License.
+- Added GitHub Topics, GitHub Discussions, and a Discord community entry point.
 
 ## 2026-11-10
 

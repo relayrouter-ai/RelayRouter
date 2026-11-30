@@ -312,6 +312,7 @@ Los ejemplos de SDK de este repositorio usan `https://api.relayrouter.app/v1` de
 - [Preguntas frecuentes](./docs/faq.md)
 - [Solución de problemas](./docs/troubleshooting.md)
 - [Política de seguridad](./SECURITY.md)
+- [Únete a la comunidad de RelayRouter en Discord](https://discord.gg/MEdCarjE)
 
 No subas tu clave API a Git. Guárdala en `.env` o en el gestor de secretos de tu plataforma.
 

@@ -314,6 +314,7 @@ Contoh SDK dalam repositori ini menggunakan `https://api.relayrouter.app/v1` sec
 - [Tanya jawab](./docs/faq.md)
 - [Pemecahan masalah](./docs/troubleshooting.md)
 - [Kebijakan keamanan](./SECURITY.md)
+- [Bergabung dengan komunitas RelayRouter di Discord](https://discord.gg/MEdCarjE)
 
 Jangan pernah memasukkan API key ke Git. Simpan di `.env` atau pengelola rahasia platform deployment Anda.
 

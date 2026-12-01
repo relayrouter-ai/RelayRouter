@@ -45,11 +45,11 @@
 >
 > RelayRouter 最新 5 条公告：
 >
+> - `2026-12-01 16:06 (UTC+8)` — 通知：因资源调整，以下模型已于2026年12月1日下架 1.下架模型 gpt-4.1-nano、gpt-5.6-luna、gpt-5.4-mini、gpt-5.4-mini-2026-03-17，影响分组：Azure-Gpt-3 2.下架模型：gpt-5.5，影响分组：Codex-Gpt-1、Codex-Gpt-2、Codex-Gpt-3 另外，模型 aigc-image-kling 正在维护中，暂时下架。
+> - `2026-12-01 15:16 (UTC+8)` — 【模型下架公告】：各位用户，以下模型已于 2026 年 12 月 1 日下架，请尽快调整调用配置，避免影响业务。 1.同步Antigravity官网下架模型:gemini-3.8-flash、gemini-4-argon,建议替换:gemini-4-hydrogen,影响分组:Anti-Gemini-2 2.同步Aistudio官网下架模型:gemini-3.5-flash、gemini-3.7-flash,影响分组:Aistudio-Gemini-3、Aistudio-Gemini-4 3.同步 Claude …
+> - `2026-12-01 10:46 (UTC+8)` — 通知：因资源调整，Aistudio-Gemini-2分组下的文本模型将于北京时间2026年12月1号11:00起下线。 补充：gemini-2.5-flash 已于2026年12月1号00:00同步官网下架。
 > - `2026-11-30 18:24 (UTC+8)` — 通知：将于北京时间12月1日 0时 0分，同步Google官方上调 gemini-4-argon、gemini-4-carbon 模型 API 价格，我们将同步调整以上模型价格。
 > - `2026-11-30 10:29 (UTC+8)` — 通知：部分旧版模型已下架，请及时切换到模型广场推荐的新版本，避免调用失败。新版本价格与原模型不同，请以模型广场显示为准。
-> - `2026-11-27 09:50 (UTC+8)` — 通知：Cli-Gemini-1分组由于风控原因暂时下架，恢复后会另行通知。给您带来不便,敬请谅解。
-> - `2026-11-26 20:50 (UTC+8)` — 通知：由于 kling-omni-image 资源不足，临时下架维护，后续资源充足再通知恢复
-> - `2026-11-25 16:07 (UTC+8)` — 通知：【计费调整】北京时间2026/11/25 16:30 起，通用视频接口调用 kling-3.0-turbo 改为按秒计价，与 Turbo 专用接口同价。此前少扣的费用不补收，其他模型和接口不受影响。具体价格以模型广场为准。
 >
 > [进入 RelayRouter 查看全部公告 →](https://relayrouter.app/register?aff=xc9N)
 <!-- relayrouter-announcements:end -->

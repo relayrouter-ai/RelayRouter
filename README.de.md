@@ -45,11 +45,11 @@
 >
 > Die neuesten 5 RelayRouter-Ankündigungen:
 >
+> - `2026-12-03 16:20 (UTC+8)` — Benachrichtigung: Die Modelle gpt-4.1-nano, gpt-4.1-nano-2025-04-14 wurden entfernt.
+> - `2026-12-03 14:55 (UTC+8)` — Benachrichtigung: doubao-seedance-2-5-260628 unterstützt jetzt die Erstellung von 4K-nativem Video und aktualisiert die Preisliste für die 4K-Abrechnung.
+> - `2026-12-03 11:35 (UTC+8)` — Benachrichtigung: Aufgrund von Ressourcenanpassungen ist die Gruppe AWS-Bedrock-2 vorübergehend offline. Wir empfehlen den Nutzern, die Gruppen Claude-Code-1Claude-Code-2Claude-Code-3 zu verwenden.
+> - `2026-12-03 00:32 (UTC+8)` — Modellveröffentlichung: glm-5.4
 > - `2026-12-01 16:06 (UTC+8)` — Benachrichtigung: Aufgrund von Ressourcenanpassungen wurden die folgenden Modelle am 1. Dezember 2026 eingestellt 1. Eingestellte Modelle gpt-4.1-nano, gpt-5.6-luna, gpt-5.4-mini, gpt-5.4-mini-2026-03-17, betroffene Gruppen: Azure-Gpt-3 2. Eingestelltes Model…
-> - `2026-12-01 15:16 (UTC+8)` — 【Modell-Abkündigungsankündigung】: Liebe Nutzer, die folgenden Modelle wurden am 1. Dezember 2026 abgekündigt. Bitte passen Sie Ihre Aufrufkonfigurationen schnellstmöglich an, um Auswirkungen auf das Geschäft zu vermeiden. 1. Abgekündigte Modelle von der Antig…
-> - `2026-12-01 10:46 (UTC+8)` — Benachrichtigung: Aufgrund von Ressourcenanpassungen wird das Textmodell in der Gruppe Aistudio-Gemini-2 ab dem 1. Dezember 2026 um 11:00 Uhr nach Peking-Zeit offline genommen. Zusatz: gemini-2.5-flash wurde am 1. Dezember 2026 um 00:00 Uhr von der offizielle…
-> - `2026-11-30 18:24 (UTC+8)` — Benachrichtigung: Am 1. Dezember um 0:00 Uhr nach Peking-Zeit wird Google offiziell die API-Preise für die Modelle gemini-4-argon und gemini-4-carbon erhöhen. Wir werden die Preise für die oben genannten Modelle entsprechend anpassen.
-> - `2026-11-30 10:29 (UTC+8)` — Benachrichtigung: Einige ältere Modelle wurden eingestellt. Bitte wechseln Sie rechtzeitig zu den neuen Versionen, die im Modellbereich empfohlen werden, um Fehlermeldungen zu vermeiden. Die Preise der neuen Versionen unterscheiden sich von den ursprünglichen…
 >
 > [RelayRouter öffnen und alle Ankündigungen ansehen →](https://relayrouter.app/register?aff=xc9N)
 <!-- relayrouter-announcements:end -->

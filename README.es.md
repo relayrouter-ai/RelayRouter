@@ -45,11 +45,11 @@
 >
 > Los 5 avisos más recientes de RelayRouter:
 >
+> - `2026-12-03 16:20 (UTC+8)` — Notificación: los modelos gpt-4.1-nano y gpt-4.1-nano-2025-04-14 han sido retirados.
+> - `2026-12-03 14:55 (UTC+8)` — Notificación: doubao-seedance-2-5-260628 ahora admite la generación de video nativo en 4K, y se ha actualizado el precio de facturación para el nivel 4K.
+> - `2026-12-03 11:35 (UTC+8)` — Notificación: Debido a ajustes de recursos, el grupo AWS-Bedrock-2 está temporalmente fuera de línea. Se recomienda a los usuarios utilizar los grupos Claude-Code-1Claude-Code-2Claude-Code-3.
+> - `2026-12-03 00:32 (UTC+8)` — Publicación del modelo: glm-5.4
 > - `2026-12-01 16:06 (UTC+8)` — Notificación: Debido a ajustes de recursos, los siguientes modelos fueron retirados el 1 de diciembre de 2026 1. Modelos retirados gpt-4.1-nano, gpt-5.6-luna, gpt-5.4-mini, gpt-5.4-mini-2026-03-17, grupos afectados: Azure-Gpt-3 2. Modelo retirado: gpt-5.5, gr…
-> - `2026-12-01 15:16 (UTC+8)` — 【Anuncio de Retiro de Modelo】: Estimados usuarios, los siguientes modelos han sido retirados el 1 de diciembre de 2026, por favor ajusten la configuración de llamadas lo antes posible para evitar afectar el negocio. 1. Modelos retirados del sitio oficial de A…
-> - `2026-12-01 10:46 (UTC+8)` — Notificación: Debido a ajustes de recursos, el modelo de texto bajo el grupo Aistudio-Gemini-2 se retirará a partir del 1 de diciembre de 2026 a las 11:00 hora de Pekín. Adicional: gemini-2.5-flash se retiró de la página oficial el 1 de diciembre de 2026 a la…
-> - `2026-11-30 18:24 (UTC+8)` — Notificación: A partir del 1 de diciembre a las 00:00, se ajustarán los precios de la API de los modelos gemini-4-argon y gemini-4-carbon según el anuncio oficial de Google. Ajustaremos los precios de los modelos mencionados.
-> - `2026-11-30 10:29 (UTC+8)` — Notificación: Algunos modelos antiguos han sido retirados, por favor cambie a las nuevas versiones recomendadas en la plaza de modelos para evitar fallos en las llamadas. Los precios de las nuevas versiones son diferentes a los de los modelos originales, por …
 >
 > [Abrir RelayRouter y ver todos los avisos →](https://relayrouter.app/register?aff=xc9N)
 <!-- relayrouter-announcements:end -->

@@ -45,11 +45,11 @@
 >
 > RelayRouter 최신 공지 5개:
 >
+> - `2026-12-04 16:12 (UTC+8)` — 공지: doubao-seedream-5-5-261028이 공식적으로 4K로 동기화되었으며 가격이 업데이트되었습니다. 4K 옵션이 추가되었고, 나머지 옵션의 가격은 변동이 없습니다. 자세한 내용은 모델 광장을 참조하세요.
+> - `2026-12-04 13:23 (UTC+8)` — 알림: 자원이 부족하여 Vertex, Aistudio 시리즈 그룹 모델 gemini-4-carbon을 사용할 수 없습니다. 해당 모델을 계속 사용해야 하는 경우 Anti-Gemini-2 그룹 사용을 권장합니다.
+> - `2026-12-04 11:36 (UTC+8)` — 모델 출시: MiniMax-M4
 > - `2026-12-03 16:20 (UTC+8)` — 공지: 모델 gpt-4.1-nano, gpt-4.1-nano-2025-04-14이(가) 단종되었습니다.
 > - `2026-12-03 14:55 (UTC+8)` — 공지: doubao-seedance-2-5-260628은 이제 4K 원본 비디오 생성을 지원하며, 4K 요금제가 업데이트되었습니다.
-> - `2026-12-03 11:35 (UTC+8)` — 알림: 자원 조정으로 인해 AWS-Bedrock-2 그룹이 일시적으로 오프라인 상태입니다. 사용자에게 Claude-Code-1Claude-Code-2Claude-Code-3 그룹 사용을 권장합니다.
-> - `2026-12-03 00:32 (UTC+8)` — 모델 배포: glm-5.4
-> - `2026-12-01 16:06 (UTC+8)` — 공지: 자원 조정으로 인해 다음 모델이 2026년 12월 1일에 서비스 종료됩니다 1. 종료 모델 gpt-4.1-nano, gpt-5.6-luna, gpt-5.4-mini, gpt-5.4-mini-2026-03-17, 영향 그룹:Azure-Gpt-3 2. 종료 모델: gpt-5.5, 영향 그룹: Codex-Gpt-1, Codex-Gpt-2, Codex-Gpt-3 또한, 모델 aigc-image-kling은 현재 유지보수 중이며, 일시적으로 서비스가 중단됩니다.
 >
 > [RelayRouter에서 모든 공지 보기 →](https://relayrouter.app/register?aff=xc9N)
 <!-- relayrouter-announcements:end -->

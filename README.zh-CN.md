@@ -45,11 +45,11 @@
 >
 > RelayRouter 最新 5 条公告：
 >
+> - `2026-12-04 16:12 (UTC+8)` — 通知：doubao-seedream-5-5-261028 已同步官方上线 4K 以及更新定价，新增 4K 档，其余档位价格不变。详情请看模型广场。
+> - `2026-12-04 13:23 (UTC+8)` — 通知：因资源紧张，Vertex、Aistudio 系列分组模型 gemini-4-carbon 不可用，如需继续使用该模型，推荐使用Anti-Gemini-2分组。
+> - `2026-12-04 11:36 (UTC+8)` — 模型上架：MiniMax-M4
 > - `2026-12-03 16:20 (UTC+8)` — 通知：模型 gpt-4.1-nano、gpt-4.1-nano-2025-04-14 已下架。
 > - `2026-12-03 14:55 (UTC+8)` — 通知：doubao-seedance-2-5-260628现已新增支持 4K 原生视频生成，同时更新 4K 档位计费价格。
-> - `2026-12-03 11:35 (UTC+8)` — 通知：因资源调整，AWS-Bedrock-2分组暂时下线。推荐用户使用Claude-Code-1Claude-Code-2Claude-Code-3分组。
-> - `2026-12-03 00:32 (UTC+8)` — 模型上架：glm-5.4
-> - `2026-12-01 16:06 (UTC+8)` — 通知：因资源调整，以下模型已于2026年12月1日下架 1.下架模型 gpt-4.1-nano、gpt-5.6-luna、gpt-5.4-mini、gpt-5.4-mini-2026-03-17，影响分组：Azure-Gpt-3 2.下架模型：gpt-5.5，影响分组：Codex-Gpt-1、Codex-Gpt-2、Codex-Gpt-3 另外，模型 aigc-image-kling 正在维护中，暂时下架。
 >
 > [进入 RelayRouter 查看全部公告 →](https://relayrouter.app/register?aff=xc9N)
 <!-- relayrouter-announcements:end -->

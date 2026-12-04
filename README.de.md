@@ -45,11 +45,11 @@
 >
 > Die neuesten 5 RelayRouter-Ankündigungen:
 >
+> - `2026-12-04 16:12 (UTC+8)` — Benachrichtigung: doubao-seedream-5-5-261028 wurde offiziell mit 4K synchronisiert und die Preisgestaltung aktualisiert, 4K-Stufen hinzugefügt, die Preise der anderen Stufen bleiben unverändert. Weitere Informationen finden Sie im Modellplatz.
+> - `2026-12-04 13:23 (UTC+8)` — Benachrichtigung: Aufgrund von Ressourcenengpässen ist das Gruppierungsmodell gemini-4-carbon der Serien Vertex und Aistudio nicht verfügbar. Wenn Sie dieses Modell weiterhin verwenden möchten, empfehlen wir die Verwendung der Anti-Gemini-2-Gruppe.
+> - `2026-12-04 11:36 (UTC+8)` — Modellveröffentlichung: MiniMax-M4
 > - `2026-12-03 16:20 (UTC+8)` — Benachrichtigung: Die Modelle gpt-4.1-nano, gpt-4.1-nano-2025-04-14 wurden entfernt.
 > - `2026-12-03 14:55 (UTC+8)` — Benachrichtigung: doubao-seedance-2-5-260628 unterstützt jetzt die Erstellung von 4K-nativem Video und aktualisiert die Preisliste für die 4K-Abrechnung.
-> - `2026-12-03 11:35 (UTC+8)` — Benachrichtigung: Aufgrund von Ressourcenanpassungen ist die Gruppe AWS-Bedrock-2 vorübergehend offline. Wir empfehlen den Nutzern, die Gruppen Claude-Code-1Claude-Code-2Claude-Code-3 zu verwenden.
-> - `2026-12-03 00:32 (UTC+8)` — Modellveröffentlichung: glm-5.4
-> - `2026-12-01 16:06 (UTC+8)` — Benachrichtigung: Aufgrund von Ressourcenanpassungen wurden die folgenden Modelle am 1. Dezember 2026 eingestellt 1. Eingestellte Modelle gpt-4.1-nano, gpt-5.6-luna, gpt-5.4-mini, gpt-5.4-mini-2026-03-17, betroffene Gruppen: Azure-Gpt-3 2. Eingestelltes Model…
 >
 > [RelayRouter öffnen und alle Ankündigungen ansehen →](https://relayrouter.app/register?aff=xc9N)
 <!-- relayrouter-announcements:end -->

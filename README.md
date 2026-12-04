@@ -45,11 +45,11 @@
 >
 > The latest 5 RelayRouter announcements:
 >
+> - `2026-12-04 22:03 (UTC+8)` — Notification: Xai-Grok-1 group text models, grok-4.3, grok-4.6, grok-4.7 models have been restored
+> - `2026-12-04 16:50 (UTC+8)` — Notice: The jev series models have been restored; due to cost adjustments, the grouping multiplier has changed. Please refer to the model plaza for details, thank you for your understanding.
 > - `2026-12-04 16:12 (UTC+8)` — Notice: doubao-seedream-5-5-261028 has been synchronized with the official launch of 4K and updated pricing, with the addition of the 4K tier, while prices for other tiers remain unchanged. For more details, please see the model plaza.
 > - `2026-12-04 13:23 (UTC+8)` — Notice: Due to resource constraints, the Vertex and Aistudio series grouped model gemini-4-carbon is unavailable. If you need to continue using this model, it is recommended to use the Anti-Gemini-2 group.
 > - `2026-12-04 11:36 (UTC+8)` — Model Launch: MiniMax-M4
-> - `2026-12-03 16:20 (UTC+8)` — Notice: The models gpt-4.1-nano and gpt-4.1-nano-2025-04-14 have been discontinued.
-> - `2026-12-03 14:55 (UTC+8)` — Notification: doubao-seedance-2-5-260628 now supports 4K native video generation, and the billing price for the 4K tier has been updated.
 >
 > [Open RelayRouter to view all announcements →](https://relayrouter.app/register?aff=xc9N)
 <!-- relayrouter-announcements:end -->

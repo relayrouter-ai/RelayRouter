@@ -45,11 +45,11 @@
 >
 > RelayRouter 最新 5 条公告：
 >
+> - `2026-12-04 22:03 (UTC+8)` — 通知：Xai-Grok-1分组文本模型，grok-4.3、grok-4.6、grok-4.7 模型已恢复
+> - `2026-12-04 16:50 (UTC+8)` — 通知：jev系列模型已恢复；因成本调整，分组倍率有所变动，详情请以模型广场为准，敬请知悉。
 > - `2026-12-04 16:12 (UTC+8)` — 通知：doubao-seedream-5-5-261028 已同步官方上线 4K 以及更新定价，新增 4K 档，其余档位价格不变。详情请看模型广场。
 > - `2026-12-04 13:23 (UTC+8)` — 通知：因资源紧张，Vertex、Aistudio 系列分组模型 gemini-4-carbon 不可用，如需继续使用该模型，推荐使用Anti-Gemini-2分组。
 > - `2026-12-04 11:36 (UTC+8)` — 模型上架：MiniMax-M4
-> - `2026-12-03 16:20 (UTC+8)` — 通知：模型 gpt-4.1-nano、gpt-4.1-nano-2025-04-14 已下架。
-> - `2026-12-03 14:55 (UTC+8)` — 通知：doubao-seedance-2-5-260628现已新增支持 4K 原生视频生成，同时更新 4K 档位计费价格。
 >
 > [进入 RelayRouter 查看全部公告 →](https://relayrouter.app/register?aff=xc9N)
 <!-- relayrouter-announcements:end -->

@@ -45,11 +45,11 @@
 >
 > Los 5 avisos más recientes de RelayRouter:
 >
+> - `2026-12-08 12:11 (UTC+8)` — Notificación: el modelo kling-video-v4 debe sincronizar el precio oficial, actualmente fuera de línea, se restaurará en espera de notificación.
 > - `2026-12-04 22:03 (UTC+8)` — Notificación: Xai-Grok-1 el modelo de texto agrupado, los modelos grok-4.3, grok-4.6, grok-4.7 han sido restaurados
 > - `2026-12-04 16:50 (UTC+8)` — Notificación: la serie de modelos jev ha sido restaurada; debido a ajustes de costos, el multiplicador de agrupación ha cambiado, para más detalles consulte la plaza de modelos, le agradecemos su comprensión.
 > - `2026-12-04 16:12 (UTC+8)` — Notificación: doubao-seedream-5-5-261028 se ha sincronizado con el lanzamiento oficial de 4K y se ha actualizado el precio, se ha añadido el nivel 4K, los precios de los demás niveles permanecen sin cambios. Para más detalles, consulte la plaza de modelos.
 > - `2026-12-04 13:23 (UTC+8)` — Notificación: Debido a la escasez de recursos, el modelo de grupo de la serie Vertex y Aistudio gemini-4-carbon no está disponible. Si necesita seguir utilizando este modelo, se recomienda usar el grupo Anti-Gemini-2.
-> - `2026-12-04 11:36 (UTC+8)` — Publicación del modelo: MiniMax-M4
 >
 > [Abrir RelayRouter y ver todos los avisos →](https://relayrouter.app/register?aff=xc9N)
 <!-- relayrouter-announcements:end -->

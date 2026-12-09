@@ -45,11 +45,11 @@
 >
 > RelayRouter 最新 5 条公告：
 >
+> - `2026-12-09 18:44 (UTC+8)` — 通知：Doubao-1Doubao-2Doubao-3doubao-image-1doubao-image-2将在2026年12月10日0点整进行分组更名调整，更名完成后平台页面会同步更新，原有计费、调用不受影响，变更后请以线上展示为准。
+> - `2026-12-09 16:08 (UTC+8)` — 通知：kling-video-v4模型恢复，已同步官方价格，支持4k和HDR，详情价格请看模型广场
+> - `2026-12-09 10:17 (UTC+8)` — 模型上架：happywan、happywan-prime，新增Alibaba-video-3分组
 > - `2026-12-08 22:41 (UTC+8)` — 通知：分组Alibaba-video-2即将在2026年12月9日早上9点整价格上调，详情请看模型广场
 > - `2026-12-08 12:11 (UTC+8)` — 通知：kling-video-v4模型需同步官方价格，暂时下线，恢复等通知。
-> - `2026-12-04 22:03 (UTC+8)` — 通知：Xai-Grok-1分组文本模型，grok-4.3、grok-4.6、grok-4.7 模型已恢复
-> - `2026-12-04 16:50 (UTC+8)` — 通知：jev系列模型已恢复；因成本调整，分组倍率有所变动，详情请以模型广场为准，敬请知悉。
-> - `2026-12-04 16:12 (UTC+8)` — 通知：doubao-seedream-5-5-261028 已同步官方上线 4K 以及更新定价，新增 4K 档，其余档位价格不变。详情请看模型广场。
 >
 > [进入 RelayRouter 查看全部公告 →](https://relayrouter.app/register?aff=xc9N)
 <!-- relayrouter-announcements:end -->

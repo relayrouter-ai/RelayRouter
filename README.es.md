@@ -45,11 +45,11 @@
 >
 > Los 5 avisos más recientes de RelayRouter:
 >
+> - `2026-12-09 18:44 (UTC+8)` — Notificación: Doubao-1Doubao-2Doubao-3doubao-image-1doubao-image-2 se realizará un ajuste de cambio de nombre de grupo el 10 de diciembre de 2026 a las 00:00 horas. Después de completar el cambio de nombre, la página de la plataforma se actualizará en consecu…
+> - `2026-12-09 16:08 (UTC+8)` — Notificación: el modelo kling-video-v4 se ha restaurado, se han sincronizado los precios oficiales, soporta 4k y HDR, para más detalles sobre los precios, consulte la plaza de modelos
+> - `2026-12-09 10:17 (UTC+8)` — Publicación del modelo: happywan, happywan-prime, nuevo grupo Alibaba-video-3
 > - `2026-12-08 22:41 (UTC+8)` — Notificación: El grupo Alibaba-video-2 tendrá un aumento de precio el 9 de diciembre de 2026 a las 9:00 a.m., para más detalles, consulte la plaza de modelos
 > - `2026-12-08 12:11 (UTC+8)` — Notificación: el modelo kling-video-v4 debe sincronizar el precio oficial, actualmente fuera de línea, se restaurará en espera de notificación.
-> - `2026-12-04 22:03 (UTC+8)` — Notificación: Xai-Grok-1 el modelo de texto agrupado, los modelos grok-4.3, grok-4.6, grok-4.7 han sido restaurados
-> - `2026-12-04 16:50 (UTC+8)` — Notificación: la serie de modelos jev ha sido restaurada; debido a ajustes de costos, el multiplicador de agrupación ha cambiado, para más detalles consulte la plaza de modelos, le agradecemos su comprensión.
-> - `2026-12-04 16:12 (UTC+8)` — Notificación: doubao-seedream-5-5-261028 se ha sincronizado con el lanzamiento oficial de 4K y se ha actualizado el precio, se ha añadido el nivel 4K, los precios de los demás niveles permanecen sin cambios. Para más detalles, consulte la plaza de modelos.
 >
 > [Abrir RelayRouter y ver todos los avisos →](https://relayrouter.app/register?aff=xc9N)
 <!-- relayrouter-announcements:end -->

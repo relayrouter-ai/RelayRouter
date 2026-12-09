@@ -45,11 +45,11 @@
 >
 > The latest 5 RelayRouter announcements:
 >
+> - `2026-12-08 22:41 (UTC+8)` — Notice: The group Alibaba-video-2 will have a price adjustment on December 9, 2026, at 9:00 AM. For details, please see the model square.
 > - `2026-12-08 12:11 (UTC+8)` — Notice: The kling-video-v4 model needs to synchronize with the official pricing and is temporarily offline, to be restored upon further notice.
 > - `2026-12-04 22:03 (UTC+8)` — Notification: Xai-Grok-1 group text models, grok-4.3, grok-4.6, grok-4.7 models have been restored
 > - `2026-12-04 16:50 (UTC+8)` — Notice: The jev series models have been restored; due to cost adjustments, the grouping multiplier has changed. Please refer to the model plaza for details, thank you for your understanding.
 > - `2026-12-04 16:12 (UTC+8)` — Notice: doubao-seedream-5-5-261028 has been synchronized with the official launch of 4K and updated pricing, with the addition of the 4K tier, while prices for other tiers remain unchanged. For more details, please see the model plaza.
-> - `2026-12-04 13:23 (UTC+8)` — Notice: Due to resource constraints, the Vertex and Aistudio series grouped model gemini-4-carbon is unavailable. If you need to continue using this model, it is recommended to use the Anti-Gemini-2 group.
 >
 > [Open RelayRouter to view all announcements →](https://relayrouter.app/register?aff=xc9N)
 <!-- relayrouter-announcements:end -->

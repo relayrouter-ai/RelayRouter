@@ -45,11 +45,11 @@
 >
 > Die neuesten 5 RelayRouter-Ankündigungen:
 >
+> - `2026-12-08 22:41 (UTC+8)` — Benachrichtigung: Die Gruppe Alibaba-video-2 wird am 9. Dezember 2026 um 9:00 Uhr die Preise erhöhen. Weitere Informationen finden Sie auf dem Modellplatz.
 > - `2026-12-08 12:11 (UTC+8)` — Benachrichtigung: Das Modell kling-video-v4 muss mit den offiziellen Preisen synchronisiert werden und ist vorübergehend offline. Wiederherstellung erfolgt nach Benachrichtigung.
 > - `2026-12-04 22:03 (UTC+8)` — Benachrichtigung: Xai-Grok-1 Gruppentextmodell, grok-4.3, grok-4.6, grok-4.7 Modelle wurden wiederhergestellt
 > - `2026-12-04 16:50 (UTC+8)` — Benachrichtigung: Die jev-Serie Modelle sind wieder verfügbar; aufgrund von Kostenanpassungen hat sich der Gruppierungsfaktor geändert. Bitte beachten Sie die Details auf dem Modellplatz. Vielen Dank für Ihr Verständnis.
 > - `2026-12-04 16:12 (UTC+8)` — Benachrichtigung: doubao-seedream-5-5-261028 wurde offiziell mit 4K synchronisiert und die Preisgestaltung aktualisiert, 4K-Stufen hinzugefügt, die Preise der anderen Stufen bleiben unverändert. Weitere Informationen finden Sie im Modellplatz.
-> - `2026-12-04 13:23 (UTC+8)` — Benachrichtigung: Aufgrund von Ressourcenengpässen ist das Gruppierungsmodell gemini-4-carbon der Serien Vertex und Aistudio nicht verfügbar. Wenn Sie dieses Modell weiterhin verwenden möchten, empfehlen wir die Verwendung der Anti-Gemini-2-Gruppe.
 >
 > [RelayRouter öffnen und alle Ankündigungen ansehen →](https://relayrouter.app/register?aff=xc9N)
 <!-- relayrouter-announcements:end -->

@@ -2,10 +2,7 @@
 
 ## Where do I register?
 
-- [relayrouter.app](https://relayrouter.app/register?aff=xc9N)
-- [relayrouter.ai](https://relayrouter.ai/register?aff=xc9N)
-
-These links contain the referral code `aff=xc9N`.
+[Visit RelayRouter](https://www.relayrouter.app)
 
 ## Can I sign in with GitHub, Google, or Linux DO?
 

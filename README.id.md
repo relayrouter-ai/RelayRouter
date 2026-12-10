@@ -25,9 +25,7 @@
 </p>
 
 <p align="center">
-  <a href="https://relayrouter.app/register?aff=xc9N"><img src="./assets/register-app.svg" alt="Daftar di relayrouter.app" height="48"></a>
-  &nbsp;&nbsp;
-  <a href="https://relayrouter.ai/register?aff=xc9N"><img src="./assets/register-ai.svg" alt="Daftar di relayrouter.ai" height="48"></a>
+  <a href="https://www.relayrouter.app">www.relayrouter.app</a>
 </p>
 
 <p align="center">
@@ -53,7 +51,7 @@
 >
 > _Sumber belum menyediakan terjemahan Bahasa Indonesia; pengumuman ditampilkan dalam bahasa Inggris._
 >
-> [Buka RelayRouter dan lihat semua pengumuman →](https://relayrouter.app/register?aff=xc9N)
+> [Buka RelayRouter dan lihat semua pengumuman →](https://www.relayrouter.app)
 <!-- relayrouter-announcements:end -->
 
 ## Mengapa RelayRouter?

@@ -25,9 +25,7 @@
 </p>
 
 <p align="center">
-  <a href="https://relayrouter.app/register?aff=xc9N"><img src="./assets/register-app.svg" alt="通过 relayrouter.app 注册" height="48"></a>
-  &nbsp;&nbsp;
-  <a href="https://relayrouter.ai/register?aff=xc9N"><img src="./assets/register-ai.svg" alt="通过 relayrouter.ai 注册" height="48"></a>
+  <a href="https://www.relayrouter.app">www.relayrouter.app</a>
 </p>
 
 <p align="center">
@@ -51,7 +49,7 @@
 > - `2026-12-09 16:08 (UTC+8)` — 通知：kling-video-v4模型恢复，已同步官方价格，支持4k和HDR，详情价格请看模型广场
 > - `2026-12-09 10:17 (UTC+8)` — 模型上架：happywan、happywan-prime，新增Alibaba-video-3分组
 >
-> [进入 RelayRouter 查看全部公告 →](https://relayrouter.app/register?aff=xc9N)
+> [进入 RelayRouter 查看全部公告 →](https://www.relayrouter.app)
 <!-- relayrouter-announcements:end -->
 
 ## 为什么选择 RelayRouter？

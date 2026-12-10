@@ -25,9 +25,7 @@
 </p>
 
 <p align="center">
-  <a href="https://relayrouter.app/register?aff=xc9N"><img src="./assets/register-app.svg" alt="relayrouter.app で登録" height="48"></a>
-  &nbsp;&nbsp;
-  <a href="https://relayrouter.ai/register?aff=xc9N"><img src="./assets/register-ai.svg" alt="relayrouter.ai で登録" height="48"></a>
+  <a href="https://www.relayrouter.app">www.relayrouter.app</a>
 </p>
 
 <p align="center">
@@ -51,7 +49,7 @@
 > - `2026-12-09 16:08 (UTC+8)` — 通知：kling-video-v4モデルが復元され、公式価格が同期されました。4KとHDRをサポートしています。詳細な価格はモデル広場をご覧ください。
 > - `2026-12-09 10:17 (UTC+8)` — モデルのアップロード：happywan、happywan-prime、新しいAlibaba-video-3グループ
 >
-> [RelayRouter ですべてのお知らせを見る →](https://relayrouter.app/register?aff=xc9N)
+> [RelayRouter ですべてのお知らせを見る →](https://www.relayrouter.app)
 <!-- relayrouter-announcements:end -->
 
 ## RelayRouter を選ぶ理由

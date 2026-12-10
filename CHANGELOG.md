@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-10
+
+- Standardized public website links to `https://www.relayrouter.app` across localized guides, FAQ, quickstart, and automated announcement links.
+
 ## v1.0.0 - 2026-11-25
 
 - Published the first stable release of the RelayRouter API quickstart.
@@ -23,7 +27,7 @@
 - Added Chinese, Russian, Korean, Japanese, Spanish, German, and Indonesian README translations.
 - Documented GitHub, Google, and Linux DO third-party sign-in.
 - Added Mainland China and global API endpoint guidance.
-- Corrected registration links and the referral code to `aff=xc9N`.
+- Updated registration links.
 
 ## 2026-09-08
 

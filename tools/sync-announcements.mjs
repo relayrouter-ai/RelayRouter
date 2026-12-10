@@ -10,7 +10,7 @@ const MAX_ITEMS = Math.max(
   1,
   Math.min(10, Number.parseInt(process.env.MAX_ANNOUNCEMENTS || "5", 10) || 5),
 );
-const VIEW_ALL_URL = "https://relayrouter.app/register?aff=xc9N";
+const VIEW_ALL_URL = "https://www.relayrouter.app";
 
 const pages = [
   {

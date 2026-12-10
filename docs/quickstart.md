@@ -2,12 +2,7 @@
 
 ## 1. Register
 
-Choose either registration page:
-
-- [relayrouter.app](https://relayrouter.app/register?aff=xc9N)
-- [relayrouter.ai](https://relayrouter.ai/register?aff=xc9N)
-
-The registration links contain the referral code `aff=xc9N`.
+Open [www.relayrouter.app](https://www.relayrouter.app) and choose the registration option.
 
 ### Sign in with another account
 

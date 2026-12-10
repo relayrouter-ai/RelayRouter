@@ -43,7 +43,7 @@
 >
 > Die neuesten 5 RelayRouter-Ankündigungen:
 >
-> - `2026-12-10 09:49 (UTC+8)` — 🔊Benachrichtigung: 🎬Creator-Rabattübergang — Das zeitlich begrenzte Angebot für Video-, Audio- und Bild-AI-Modelle findet vom 9. Dezember 15:35 bis 16. Dezember 15:35 statt. Audio- und Video-Modelle sind bis zu 45 % reduziert. Viel Spaß beim Ausprobieren!🎉
+> - `2026-12-10 13:04 (UTC+8)` — Benachrichtigung: Die Modelle veo_3_1-fast, veo_3_1-components, veo_3_1 wurden aus dem Sortiment genommen.
 > - `2026-12-09 23:52 (UTC+8)` — Modellveröffentlichung: gemini-nano-banana-3
 > - `2026-12-09 18:44 (UTC+8)` — Benachrichtigung: Volcengine-1Volcengine-2Volcengine-3Volcengine-image-1Volcengine-image-2 werden am 10. Dezember 2026 um 0:00 Uhr eine Gruppenumbenennung durchführen. Nach Abschluss der Umbenennung wird die Plattformseite synchron aktualisiert. Die bisherige…
 > - `2026-12-09 16:08 (UTC+8)` — Benachrichtigung: Das Modell kling-video-v4 wurde wiederhergestellt, die offiziellen Preise wurden synchronisiert, unterstützt 4K und HDR. Für Details zu den Preisen siehe Modellplatz.

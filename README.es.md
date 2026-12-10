@@ -43,7 +43,7 @@
 >
 > Los 5 avisos más recientes de RelayRouter:
 >
-> - `2026-12-10 09:49 (UTC+8)` — 🔊Notificación: 🎬Oferta de transición para creadores——La promoción limitada del modelo de IA de video, audio e imagen estará disponible del 9 de diciembre a las 15:35 hasta el 16 de diciembre a las 15:35, los modelos de la serie Audio&Video con descuentos de h…
+> - `2026-12-10 13:04 (UTC+8)` — Notificación: los modelos veo_3_1-fast, veo_3_1-components, veo_3_1 han sido retirados.
 > - `2026-12-09 23:52 (UTC+8)` — Publicación del modelo: gemini-nano-banana-3
 > - `2026-12-09 18:44 (UTC+8)` — Notificación: Volcengine-1Volcengine-2Volcengine-3Volcengine-image-1Volcengine-image-2 se realizará un ajuste de cambio de nombre de grupo el 10 de diciembre de 2026 a las 00:00 horas. Después de completar el cambio de nombre, la página de la plataforma se ac…
 > - `2026-12-09 16:08 (UTC+8)` — Notificación: el modelo kling-video-v4 se ha restaurado, se han sincronizado los precios oficiales, soporta 4k y HDR, para más detalles sobre los precios, consulte la plaza de modelos

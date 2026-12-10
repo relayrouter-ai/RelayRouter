@@ -45,11 +45,11 @@
 >
 > 5 pengumuman RelayRouter terbaru:
 >
-> - `2026-12-09 18:44 (UTC+8)` — Notice: Doubao-1Doubao-2Doubao-3doubao-image-1doubao-image-2 will undergo a group renaming adjustment at 0:00 on December 10, 2026. The platform page will be updated accordingly after the renaming is completed. The original billing and calls will not be affec…
+> - `2026-12-10 09:49 (UTC+8)` — 🔊Notice: 🎬Creator Discount Transition—Limited-time offer on Video, Audio, and Image AI models will take place from December 9, 15:35 to December 16, 15:35. Audio & Video series models are available at up to 45% off. Welcome to experience!🎉
+> - `2026-12-09 23:52 (UTC+8)` — Model Launch: gemini-nano-banana-3
+> - `2026-12-09 18:44 (UTC+8)` — Notice: Volcengine-1Volcengine-2Volcengine-3Volcengine-image-1Volcengine-image-2 will undergo a group renaming adjustment at 0:00 on December 10, 2026. The platform page will be updated accordingly after the renaming is completed. The original billing and cal…
 > - `2026-12-09 16:08 (UTC+8)` — Notice: The kling-video-v4 model has been restored, official pricing has been synchronized, supports 4K and HDR, for detailed pricing please see the model square
 > - `2026-12-09 10:17 (UTC+8)` — Model launch: happywan, happywan-prime, new Alibaba-video-3 group
-> - `2026-12-08 22:41 (UTC+8)` — Notice: The group Alibaba-video-2 will have a price adjustment on December 9, 2026, at 9:00 AM. For details, please see the model square.
-> - `2026-12-08 12:11 (UTC+8)` — Notice: The kling-video-v4 model needs to synchronize with the official pricing and is temporarily offline, to be restored upon further notice.
 >
 > _Sumber belum menyediakan terjemahan Bahasa Indonesia; pengumuman ditampilkan dalam bahasa Inggris._
 >

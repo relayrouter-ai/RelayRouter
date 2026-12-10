@@ -45,11 +45,11 @@
 >
 > RelayRouter 最新 5 条公告：
 >
-> - `2026-12-09 18:44 (UTC+8)` — 通知：Doubao-1Doubao-2Doubao-3doubao-image-1doubao-image-2将在2026年12月10日0点整进行分组更名调整，更名完成后平台页面会同步更新，原有计费、调用不受影响，变更后请以线上展示为准。
+> - `2026-12-10 09:49 (UTC+8)` — 🔊通知：🎬创作者优惠转场——视频音频图像AI模型限时特惠将于 12月9日15:35 — 12月16日15:35 开展，Audio&Video系列模型低至5.5折，欢迎体验！🎉
+> - `2026-12-09 23:52 (UTC+8)` — 模型上架：gemini-nano-banana-3
+> - `2026-12-09 18:44 (UTC+8)` — 通知：Volcengine-1Volcengine-2Volcengine-3Volcengine-image-1Volcengine-image-2将在2026年12月10日0点整进行分组更名调整，更名完成后平台页面会同步更新，原有计费、调用不受影响，变更后请以线上展示为准。
 > - `2026-12-09 16:08 (UTC+8)` — 通知：kling-video-v4模型恢复，已同步官方价格，支持4k和HDR，详情价格请看模型广场
 > - `2026-12-09 10:17 (UTC+8)` — 模型上架：happywan、happywan-prime，新增Alibaba-video-3分组
-> - `2026-12-08 22:41 (UTC+8)` — 通知：分组Alibaba-video-2即将在2026年12月9日早上9点整价格上调，详情请看模型广场
-> - `2026-12-08 12:11 (UTC+8)` — 通知：kling-video-v4模型需同步官方价格，暂时下线，恢复等通知。
 >
 > [进入 RelayRouter 查看全部公告 →](https://relayrouter.app/register?aff=xc9N)
 <!-- relayrouter-announcements:end -->

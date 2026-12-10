@@ -45,11 +45,11 @@
 >
 > Die neuesten 5 RelayRouter-Ankündigungen:
 >
-> - `2026-12-09 18:44 (UTC+8)` — Benachrichtigung: Doubao-1Doubao-2Doubao-3doubao-image-1doubao-image-2 werden am 10. Dezember 2026 um 0:00 Uhr eine Gruppenumbenennung durchführen. Nach Abschluss der Umbenennung wird die Plattformseite synchron aktualisiert. Die bisherigen Abrechnungen und A…
+> - `2026-12-10 09:49 (UTC+8)` — 🔊Benachrichtigung: 🎬Creator-Rabattübergang — Das zeitlich begrenzte Angebot für Video-, Audio- und Bild-AI-Modelle findet vom 9. Dezember 15:35 bis 16. Dezember 15:35 statt. Audio- und Video-Modelle sind bis zu 45 % reduziert. Viel Spaß beim Ausprobieren!🎉
+> - `2026-12-09 23:52 (UTC+8)` — Modellveröffentlichung: gemini-nano-banana-3
+> - `2026-12-09 18:44 (UTC+8)` — Benachrichtigung: Volcengine-1Volcengine-2Volcengine-3Volcengine-image-1Volcengine-image-2 werden am 10. Dezember 2026 um 0:00 Uhr eine Gruppenumbenennung durchführen. Nach Abschluss der Umbenennung wird die Plattformseite synchron aktualisiert. Die bisherige…
 > - `2026-12-09 16:08 (UTC+8)` — Benachrichtigung: Das Modell kling-video-v4 wurde wiederhergestellt, die offiziellen Preise wurden synchronisiert, unterstützt 4K und HDR. Für Details zu den Preisen siehe Modellplatz.
 > - `2026-12-09 10:17 (UTC+8)` — Modellveröffentlichung: happywan, happywan-prime, neue Alibaba-video-3 Gruppe
-> - `2026-12-08 22:41 (UTC+8)` — Benachrichtigung: Die Gruppe Alibaba-video-2 wird am 9. Dezember 2026 um 9:00 Uhr die Preise erhöhen. Weitere Informationen finden Sie auf dem Modellplatz.
-> - `2026-12-08 12:11 (UTC+8)` — Benachrichtigung: Das Modell kling-video-v4 muss mit den offiziellen Preisen synchronisiert werden und ist vorübergehend offline. Wiederherstellung erfolgt nach Benachrichtigung.
 >
 > [RelayRouter öffnen und alle Ankündigungen ansehen →](https://relayrouter.app/register?aff=xc9N)
 <!-- relayrouter-announcements:end -->

@@ -43,11 +43,11 @@
 >
 > RelayRouter 최신 공지 5개:
 >
+> - `2026-12-11 11:07 (UTC+8)` — 모델 상장: magi-2, 추가된 Magi-video-1 그룹
 > - `2026-12-10 13:04 (UTC+8)` — 공지: 모델 veo_3_1-fast, veo_3_1-components, veo_3_1이(가) 단종되었습니다.
 > - `2026-12-09 23:52 (UTC+8)` — 모델 출시: gemini-nano-banana-3
 > - `2026-12-09 18:44 (UTC+8)` — 공지: Volcengine-1Volcengine-2Volcengine-3Volcengine-image-1Volcengine-image-2는 2026년 12월 10일 0시 정각에 그룹 이름 조정을 진행합니다. 이름 변경이 완료되면 플랫폼 페이지가 동기화되어 업데이트되며, 기존의 요금 및 호출에는 영향을 미치지 않습니다. 변경 후에는 온라인 표시를 기준으로 해주시기 바랍니다.
 > - `2026-12-09 16:08 (UTC+8)` — 공지: kling-video-v4 모델이 복구되었으며, 공식 가격이 동기화되었습니다. 4k 및 HDR을 지원합니다. 자세한 가격은 모델 광장을 참조하십시오.
-> - `2026-12-09 10:17 (UTC+8)` — 모델 상장: happywan, happywan-prime, 신규 Alibaba-video-3 그룹
 >
 > [RelayRouter에서 모든 공지 보기 →](https://www.relayrouter.app)
 <!-- relayrouter-announcements:end -->

@@ -43,11 +43,11 @@
 >
 > RelayRouter 最新 5 条公告：
 >
+> - `2026-12-11 11:07 (UTC+8)` — 模型上架：magi-2，新增Magi-video-1分组
 > - `2026-12-10 13:04 (UTC+8)` — 通知：模型 veo_3_1-fast、veo_3_1-components、veo_3_1 已下架。
 > - `2026-12-09 23:52 (UTC+8)` — 模型上架：gemini-nano-banana-3
 > - `2026-12-09 18:44 (UTC+8)` — 通知：Volcengine-1Volcengine-2Volcengine-3Volcengine-image-1Volcengine-image-2将在2026年12月10日0点整进行分组更名调整，更名完成后平台页面会同步更新，原有计费、调用不受影响，变更后请以线上展示为准。
 > - `2026-12-09 16:08 (UTC+8)` — 通知：kling-video-v4模型恢复，已同步官方价格，支持4k和HDR，详情价格请看模型广场
-> - `2026-12-09 10:17 (UTC+8)` — 模型上架：happywan、happywan-prime，新增Alibaba-video-3分组
 >
 > [进入 RelayRouter 查看全部公告 →](https://www.relayrouter.app)
 <!-- relayrouter-announcements:end -->
